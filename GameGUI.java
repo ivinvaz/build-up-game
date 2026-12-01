@@ -3,6 +3,7 @@ import src.Artefato;
 import src.Inimigo;
 import src.Mochila;
 import src.Pocao;
+import src.RankingService; 
 import src.Usuario;
 
 import javax.swing.*;
